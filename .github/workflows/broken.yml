@@ -9,7 +9,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE: ghcr.io/${{ github.repository_owner }}/DEMO-APP
+  IMAGE: ghcr.io/papahet163/pipeline-lab
 
 jobs:
   lint-test:
